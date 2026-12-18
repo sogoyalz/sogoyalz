@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: readme-build
+  group: profile-cards
   cancel-in-progress: false
 jobs:
   cards:
