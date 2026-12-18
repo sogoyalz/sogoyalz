@@ -44,4 +44,5 @@ jobs:
           git config user.email "github-actions-bot@sogoyalz.github.io"
           git config user.name "sogoyalz/GitHub-Actions-Bot"
           git commit -m "Updated README"
+          git pull --rebase origin main
           git push
