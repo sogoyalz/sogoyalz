@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sogoyalz&label=Profile%20Views&color=F32BCE&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=sogoyalz&label=Profile%20Views&color=F5B83D&style=flat" alt="Profile views" />
 </p>
 
 <h1 align="center">Sourav 👨‍💻</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1200&color=F32BCE&center=true&vCenter=true&width=720&lines=Building+trading+systems;And+the+tools+that+try+to+break+them;CS+%40+Texas+Tech%2C+Honors+College;Open+to+Summer+2027+internships" alt="Building trading systems, and the tools that try to break them" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1200&color=F5B83D&center=true&vCenter=true&width=720&lines=Building+trading+systems;And+the+tools+that+try+to+break+them;CS+%40+Texas+Tech%2C+Honors+College;Open+to+Summer+2027+internships" alt="Building trading systems, and the tools that try to break them" />
 </p>
 
 <p align="center">
-  <a href="https://sogoyalz.github.io/personal-website/"><img src="https://img.shields.io/badge/Portfolio-sogoyalz.github.io-F32BCE?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=555555" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/sogoyalz"><img src="https://img.shields.io/badge/LinkedIn-sogoyalz-F32BCE?style=for-the-badge&labelColor=555555" alt="LinkedIn" /></a>
+  <a href="https://sogoyalz.github.io/personal-website/"><img src="https://img.shields.io/badge/Portfolio-sogoyalz.github.io-F5B83D?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=555555" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/sogoyalz"><img src="https://img.shields.io/badge/LinkedIn-sogoyalz-F5B83D?style=for-the-badge&labelColor=555555" alt="LinkedIn" /></a>
 </p>
 
 ## Tech Stack
