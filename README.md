@@ -5,7 +5,7 @@
 <h1 align="center">Sourav 👨‍💻</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1200&color=F5B83D&center=true&vCenter=true&width=720&lines=Building+trading+systems;And+the+tools+that+try+to+break+them;CS+%40+Texas+Tech%2C+Honors+College;Open+to+Summer+2027+internships" alt="Building trading systems, and the tools that try to break them" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1200&color=F5B83D&center=true&vCenter=true&width=720&lines=Building+trading+systems;And+the+tools+that+try+to+break+them;CS+%40+Texas+Tech%2C+Honors+College;Open+to+Summer+2027+internships" alt="Building trading systems, and the tools that try to break them. CS @ Texas Tech, Honors College. Open to Summer 2027 internships." />
 </p>
 
 <p align="center">
